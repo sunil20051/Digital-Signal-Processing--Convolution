@@ -19,46 +19,11 @@ Step 6: Plot the sequence with x-label and y-label with suitable title
 Step 7: Terminate the program.
 
 ## PROGRAM: 
-%Name: Sunil nath M.J   Reg No:212224053004
-clear all;
-close all;
-clc;
 
-% INPUT SEQUENCE
-a = input('enter the starting of x(n): ');
-x = input('enter the x(n) sequence: ');
+<img width="993" height="1600" alt="image" src="https://github.com/user-attachments/assets/82a080cf-d236-4586-ab47-67b6fc43d60b" />
+<img width="1422" height="710" alt="image" src="https://github.com/user-attachments/assets/50ab85a0-3d8c-4fec-82fc-0647190f33e8" />
 
-n_a = a : length(x)+a-1;
 
-figure(1);
-stem(n_a,x);
-xlabel('time');
-
-ylabel('amplitude');
-title('input sequence');
-
-% IMPULSE SEQUENCE
-b = input('enter the starting of h(n): ');
-y = input('enter the h(n) sequence: ');
-
-m = b : length(y)+b-1;
-
-figure(2);
-stem(m,y);
-xlabel('time');
-ylabel('amplitude');
-title('impulse response');
-% {2,-1,4,9,-3}*{3,-4,1,1,-2.3,5}
-% LINEAR CONVOLUTION
-z = conv(x,y);
-
-n1 = a+b : length(z)+a+b-1;
-
-figure(3); 
-stem(n1,z);
-xlabel('time');
-ylabel('amplitude');
-title('linear convolution');
 
 
 ## OUTPUT:
